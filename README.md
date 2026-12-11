@@ -18,8 +18,7 @@ competitive_analysis.twbx   Weeks 8-10 workbook 2
 
 ## Weekly Deliverables
 
-| Week | Script | What it does 
-|---|---|---|---|
+| Week | Script | What it does |
 | 1 | `IDX_Week1.py` | Loads every monthly Sold and Listing file (January 2024 onward), checks for missing months, concatenates them, and filters to `PropertyType == 'Residential'`. Logs row counts at each step. 
 | 2 | `IDX_Week2.py` | Exploratory data analysis: dataset structure, property types, missing-value report (columns over 90% null are dropped unless they are core fields), numeric distributions with histograms and boxplots, and a set of sold-data questions. 
 | 3 | `IDX_Week3.py` | Pulls the FRED `MORTGAGE30US` series, averages it to monthly, and merges it onto both datasets by year-month (close date for sold, listing contract date for listings). 
