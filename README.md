@@ -18,7 +18,7 @@ competitive_analysis.twbx   Weeks 8-10 workbook 2
 
 ## Weekly Deliverables
 
-| Week | Script | What it does | Main output |
+| Week | Script | What it does 
 |---|---|---|---|
 | 1 | `IDX_Week1.py` | Loads every monthly Sold and Listing file (January 2024 onward), checks for missing months, concatenates them, and filters to `PropertyType == 'Residential'`. Logs row counts at each step. 
 | 2 | `IDX_Week2.py` | Exploratory data analysis: dataset structure, property types, missing-value report (columns over 90% null are dropped unless they are core fields), numeric distributions with histograms and boxplots, and a set of sold-data questions. 
@@ -26,7 +26,7 @@ competitive_analysis.twbx   Weeks 8-10 workbook 2
 | 4-5 | `IDX_Week4-5.py` | Data cleaning for both datasets: date and numeric conversion, dropping redundant columns, missing and invalid value handling, date-consistency flags (sold only), and geographic coordinate flags. Prints before/after row counts. 
 | 6 | `IDX_Week6.py` | Feature engineering: price ratio, close-to-original-list ratio, price per sq ft, Year / Month / YrMo, listing-to-contract days, contract-to-close days (sold only), and school district from coordinates. Also writes segment summaries by property type, county/area, and office. 
 | 7 | `IDX_Week7.py` | Outlier handling with the IQR method on price, living area and days on market. Outliers are flagged, not deleted, so there is a full flagged file and a separate filtered file. Includes a before/after comparison and a written comparison at the bottom of the script. 
-| 8-10 | Tableau | Dashboards built from the Week 7 flagged files (see below). | `market_analysis.twbx`, `competitive_analysis.twbx` |
+| 8-10 | Tableau | Dashboards built from the Week 7 flagged files (see below).
 
 ### Sold vs. Listings
 
